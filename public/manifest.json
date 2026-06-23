@@ -1,0 +1,19 @@
+{
+  "name": "Tibyan Certified Translation",
+  "short_name": "Tibyan",
+  "description": "Certified translation office in Kuwait — legal, medical, academic and business translation.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1b2447",
+  "theme_color": "#1b2447",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
